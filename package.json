@@ -1,0 +1,16 @@
+{
+  "name": "scam-spotting-guide",
+  "version": "1.0.0",
+  "description": "Plain-English beginner manual for recognizing phone, email, and AI voice scams. By Asdale Dynamics, LLC.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC"
+}

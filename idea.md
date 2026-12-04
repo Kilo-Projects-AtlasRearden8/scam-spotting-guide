@@ -1,0 +1,6 @@
+Problem: Seniors are targeted by phone, email, and AI voice scams every day. Example: an 82-year-old gets a call that sounds exactly like their grandson crying, saying he is in jail and needs $2,000 wired immediately - it is an AI-generated voice clone scam, and the senior loses money because they cannot tell the voice is fake.
+Who: Seniors (age 65+) who are not technical, including Dylan Asdale's own family members and readers of his plain-English AI manuals.
+Today: They rely on family members to screen calls or simply ignore unknown callers, which causes them to miss real calls from doctors and family, and leaves them unprepared when a scam reaches them anyway.
+Alternatives: (1) FTC scam alerts (consumer.ftc.gov) - accurate but written in dense government language seniors find hard to read and act on; (2) AARP Fraud Watch Network - good coverage but requires membership sign-up and is not a printable step-by-step checklist seniors can keep by the phone.
+Why this wins: A printable, plain-English beginner manual with exact scam scripts, a verify-then-respond checklist, and a one-page safety sheet - no sign-up, no personal data requested, written in the same friendly "like a friend would" voice Asdale Dynamics uses in its books.
+VERDICT: BUILD
